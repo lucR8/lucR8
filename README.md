@@ -1,6 +1,6 @@
 # Hi, I'm Luc Renaud
 
-Final-year engineering student specializing in **Data Science, Machine Learning, and AI**, currently looking for a **6-month end-of-studies internship**.
+Final-year engineering student specializing in **Data Science and AI**, currently looking for a **6-month end-of-studies internship**.
 
 I work on applied projects at the intersection of:
 - **Machine Learning**
@@ -61,7 +61,7 @@ NLP project comparing lightweight Transformer-based approaches to classify custo
 `SQL` `PySpark` `Azure`
 
 **Tools**  
-`Git` `Jupyter` `Linux`
+`Git` `Jupyter`
 
 ## Education
 
